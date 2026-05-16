@@ -5,6 +5,8 @@ Proof-of-concept project to test a Retrieval-Augmented Generation system.
 ## Start
 
 ```sh
+docker compose up
+ollama serve
 pnpm install
 pnpm run dev
 ```
